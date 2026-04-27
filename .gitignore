@@ -1,0 +1,56 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Dataset / large binary files ──────────────────────────────────────────────
+# Raw sensor logs — too large for version control; retrieve from source
+data/**/*.csv
+data/**/*.txt
+*.csv
+*.txt
+
+# ── Generated outputs ─────────────────────────────────────────────────────────
+output/
+*.png
+*.jpg
+*.jpeg
+
+# ── Office temp files ─────────────────────────────────────────────────────────
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.key
+secrets.*
+
+# ── Claude Code internal ───────────────────────────────────────────────────────
+.claude/
